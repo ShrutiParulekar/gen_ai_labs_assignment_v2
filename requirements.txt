@@ -1,0 +1,13 @@
+openrouter>=0.7.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
+sqlparse>=0.4.4
+langgraph>=1.0.0
+langchain>=1.0.0
+langchain-openai>=0.2.0
+fastmcp>=2.0.0
+fastapi>=0.100.0
+uvicorn>=0.30.0
+dotenv
+fastapi 
+uvicorn
